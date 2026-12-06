@@ -17,11 +17,11 @@ Para el libro del taller, usa `search_books` de la misma Biblioteca: título, au
 
 ## Archivos de esta skill
 
-- `assets/logo-casa-buho.png`, `assets/logo-casa-buho-blanco.png` y `assets/buho.png`: el logo, para pegarlo con código. La guía dice cuándo usar cada uno.
+- `assets/logo-casa-buho.png` (logo principal), `assets/logo-casa-buho-redondo.png` (logo redondo) y `assets/buho.png` (solo el búho): para pegarlos con código. La guía dice cuándo usar cada uno.
 - `assets/fuentes/`: las fuentes de títulos (Fredoka) y de textos (Nunito), para PDFs, brochures y presentaciones hechos con código.
 
 ## Reglas mínimas (solo si no tienes la guía)
 
-- Nunca le pidas al generador de imágenes que dibuje el búho ni el logo. Pega el archivo de `assets/` con código, o deja ese espacio libre para ponerlo después.
+- Nunca le pidas al generador de imágenes que dibuje el búho ni el logo. Pega el archivo de `assets/` con código (el principal sobre fondos claros, el redondo sobre fondos de color o fotos), o deja ese espacio libre para ponerlo después.
 - Colores: papel `#F2F4EB`, verde azulado `#327670` y uno o dos acentos (coral `#F04234`, amarillo `#FFCD60`, salvia `#61B6AA`, ámbar `#F9AB0B`). Cuatro como máximo.
 - Una sola escena, mucho espacio libre, sin brillos, sin 3D brillante y sin texto inventado. El título, corto y con la ortografía revisada.

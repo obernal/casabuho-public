@@ -2,6 +2,16 @@
 
 Public files from Casa Búho, a literary space for children.
 
+## brand/
+
+The Casa Búho logos, with transparent backgrounds:
+
+- `logo-casa-buho.pdf` / `.png`: the main logo (owl, "Casa Búho", "Biblioteca Comunitaria"), for light backgrounds.
+- `logo-casa-buho-redondo.pdf` / `.png`: the round logo, for coloured or dark backgrounds and photos.
+- `buho.png`: the owl on its own.
+
+The PDFs are vector, for print and Canva.
+
 ## skills/
 
 Skills for AI assistants (ChatGPT, Claude, Codex).
@@ -17,4 +27,4 @@ Skills for AI assistants (ChatGPT, Claude, Codex).
 ## Licences
 
 - Fonts in `skills/casa-buho-diseno/assets/fuentes/` (Fredoka, Nunito): SIL Open Font License 1.1; the licence texts are next to them.
-- The Casa Búho logo and owl (`skills/casa-buho-diseno/assets/*.png`) belong to Casa Búho. They're here so the skill can use them on Casa Búho's own materials; they aren't licensed for other uses.
+- The Casa Búho logos and owl (`brand/`, `skills/casa-buho-diseno/assets/*.png`) belong to Casa Búho. They're here for Casa Búho's own materials and the people who make them; they aren't licensed for other uses.
